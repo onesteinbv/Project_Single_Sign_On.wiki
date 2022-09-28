@@ -84,4 +84,6 @@ If your playbooks are in a git repository ()and why wouldn't they be?)
  $ cat .gitignore
  .vault-password
 
+# Additional reading
 
+- [Ansible page about vault](https://docs.ansible.com/ansible/latest/user_guide/vault.html#passing-a-single-password)
