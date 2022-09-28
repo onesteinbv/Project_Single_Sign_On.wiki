@@ -21,6 +21,10 @@ If you run into errors, please open an issue.
 
 All applications should have their own wiki page describing possible pitfalls.
 
+Table of content (could be out of sync with wiki)
+
+- [Setup. Basically explaining Ansible vault](Setup.md)
+
 # Keep calm...
 
 This is work in progress. We hope you will find it useful.
