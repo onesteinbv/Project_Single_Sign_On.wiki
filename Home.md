@@ -36,6 +36,7 @@ Table of content (could be out of sync with wiki)
   - [Gitlab](wiki/Gitlab)
   - [Jenkins](wiki/Jenkins)
   - [Keycloak](wiki/Keycloak)
+  - [Nextcloud](wiki/Nextcloud)
   - [Xwiki](wiki/Xwiki)
 
 # Keep calm...

@@ -14,5 +14,9 @@ This is the way we provision the Keycloak server with admin id and password.
 
 You will need this password every time you want to manage users or create realms in Keycloak.
 
+It would be a smart idea to read up a bit about how this SSO stuff actually works.
 
+Also, the browser extension "saml-tracer" has proven to be extremely valuable at some times.
+
+- [What is an Entity ID](https://spaces.at.internet2.edu/display/federation/saml-metadata-entityid)
 
