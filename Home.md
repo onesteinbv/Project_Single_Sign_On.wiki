@@ -23,6 +23,7 @@ All applications should have their own wiki page describing possible pitfalls.
 
 Table of content (could be out of sync with wiki)
 
+- [Read this first](wiki/Read-this-first)
 - [Setup. Basically explaining Ansible vault](wiki/Setup)
 
 # Keep calm...
