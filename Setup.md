@@ -41,6 +41,12 @@ keycloak_server_url: https://kc.your-domain.tld
 realm: my_realm
 domain: my-domain.lan  
 timezone: Europe/Amsterdam
+
+# If you are using Bitwarden
+bw_organization_name: "Organizationname"
+# The following id is probably the same as your organization name.
+bw_organization_id: "Organizationname"
+
 ```
 
 # Getting started with vault

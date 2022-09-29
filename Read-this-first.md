@@ -16,7 +16,7 @@ And trust me, that was already a lot of hard work!
 I'm no security expert, so no doubt things can be hardened.
 
 This repo is based on "Release early, release often".
-So make an issue if you see options for improvements, but preferably in the form of a PR.
+So make an issue if you see options for improvements, but preferably accompanied by a PR.
 
 ## Architecture
 

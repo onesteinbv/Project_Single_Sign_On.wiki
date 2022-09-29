@@ -33,6 +33,7 @@ Table of content (could be out of sync with wiki)
 - [Setup. Basically explaining Ansible vault](wiki/Setup)
 - Applications (trying to do this in alphabetical order)
   - [Bitwarden](wiki/Bitwarden)
+  - [Gitlab](wiki/Gitlab)
   - [Jenkins](wiki/Jenkins)
   - [Xwiki](wiki/Xwiki)
 
