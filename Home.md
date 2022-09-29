@@ -25,6 +25,8 @@ Table of content (could be out of sync with wiki)
 
 - [Read this first](wiki/Read-this-first)
 - [Setup. Basically explaining Ansible vault](wiki/Setup)
+- Applications (trying to do this in alphabetical order)
+  - [Xwiki](wiki/Xwiki)
 
 # Keep calm...
 

@@ -1,6 +1,18 @@
 # Creating your initial setup
 
-This page talks about Ansible vault to secure how you use passwords.
+To get things set up, you need to look at the 'global_vars.yml' file and set the variables to match your environment.
+First install the install the Keycloak server if you haven't got one yet.
+Define your own 'realm' in keycloak and enter the name in the 'global_vars.yml´ file.
+
+Edit the encrypted-vars.yml file and change the settings to make your environment.
+See below for the mandatory contents.A
+
+Check if your Linunx distribution has the excellent 'mkcert' program in its repositories.
+If not, download 'mkcert' from [here](https://github.com/FiloSottile/mkcert).
+and put it in the 'files' subdirectory.
+
+
+The rest of the page talks about Ansible vault and how to secure passwords.
 If you know this already, you can skip this page.
 
 # Getting started with vault
@@ -26,12 +38,12 @@ So, as an example, the contents of this file could look like this:
 
 ```
 # Keycloack
-adminid: admin
-adminpw: very_secret_password
+kc_adminid: admin
+kc_adminpw: very_secret_password
  
 # BitWarden
-bitwarden_installation_id: some_weird_string
-bitwarden_installation_key: also_some_weird_string
+bw_installation_id: some_weird_string
+bw_installation_key: some_other_weird_string
 ```
 
 When you have entered this you can save and close this file.

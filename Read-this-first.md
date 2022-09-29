@@ -2,6 +2,10 @@
 
 This page is intended to tell you about the architecture of the things here.
 
+** The playbooks will probably not work out of the box on your environment!**
+
+Study them and adapt them where needed.
+
 ## Security
 
 Most important about a project like this is security.
@@ -10,8 +14,6 @@ Having said that, **don't expect it here.**
 This project is about proof of concepts. It will get you a working SSO setup for the applications mentioned.
 And trust me, that was already a lot of hard work!
 I'm no security expert, so no doubt things can be hardened.
-
-
 
 This repo is based on "Release early, release often".
 So tell me if you see improvements, preferable with a PR.
@@ -29,6 +31,12 @@ There are multiple Single Sign On mechanisms:
 And every application included in this repo supports at least one of those mechanisms.
 
 The playbooks are written for the application in question.
+PLaybooks also contain comments. Even about things that didn't work. 
+
+The playbooks are currently for Ubuntu servers. It would be relatively easy to adapt them to other distributions.
+
+Sometimes we use Apache web server, sometimes Nginx.
+The politically correct way to answer why is so that you see different solutions to similar problems.
 
 The basic flow of a playbook is as follows:
 
