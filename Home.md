@@ -35,6 +35,7 @@ Table of content (could be out of sync with wiki)
   - [Bitwarden](wiki/Bitwarden)
   - [Gitlab](wiki/Gitlab)
   - [Jenkins](wiki/Jenkins)
+  - [Keycloak](wiki/Keycloak)
   - [Xwiki](wiki/Xwiki)
 
 # Keep calm...
