@@ -39,6 +39,7 @@ Table of content (could be out of sync with wiki)
   - [Nextcloud](wiki/Nextcloud)
   - [Odoo](wiki/Odoo)
   - [Xwiki](wiki/Xwiki)
+  - [Zabbix](wiki/Zabbix)
 
 # Keep calm...
 
