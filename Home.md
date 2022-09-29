@@ -37,6 +37,7 @@ Table of content (could be out of sync with wiki)
   - [Jenkins](wiki/Jenkins)
   - [Keycloak](wiki/Keycloak)
   - [Nextcloud](wiki/Nextcloud)
+  - [Odoo](wiki/Odoo)
   - [Xwiki](wiki/Xwiki)
 
 # Keep calm...
