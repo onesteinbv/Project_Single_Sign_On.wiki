@@ -5,15 +5,43 @@ First install the install the Keycloak server if you haven't got one yet.
 Define your own 'realm' in keycloak and enter the name in the 'global_vars.yml´ file.
 
 Edit the encrypted-vars.yml file and change the settings to make your environment.
-See below for the mandatory contents.A
+See below for the mandatory contents.
+
+Do the same for the 'global-vars.yml' file.
 
 Check if your Linunx distribution has the excellent 'mkcert' program in its repositories.
 If not, download 'mkcert' from [here](https://github.com/FiloSottile/mkcert).
 and put it in the 'files' subdirectory.
 
+**A lot of Keycloak installation assume you proxy the "/auth" url to the Keycloak back-end.
+We don't. So take this into account when reading online about Keycloak Url' starting with "/auth"
 
 The rest of the page talks about Ansible vault and how to secure passwords.
 If you know this already, you can skip this page.
+
+## Needed extra files.
+
+You will need your own version of encrypted-vars.yml. It's contents similar to this:
+
+```
+# Keycloack
+kc_adminid: admin
+kc_adminpw: very_secret_password
+ 
+# BitWarden
+bw_installation_id: some_weird_string
+bw_installation_key: some_other_weird_string
+```
+
+You will also need your own version of global-vars.yml. It's contents similar to this:
+
+```
+ansible_python_interpreter: /usr/bin/python3
+keycloak_server_url: https://kc.your-domain.tld
+realm: my_realm
+domain: my-domain.lan  
+timezone: Europe/Amsterdam
+```
 
 # Getting started with vault
 

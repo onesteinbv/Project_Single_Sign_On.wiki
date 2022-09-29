@@ -16,7 +16,7 @@ And trust me, that was already a lot of hard work!
 I'm no security expert, so no doubt things can be hardened.
 
 This repo is based on "Release early, release often".
-So tell me if you see improvements, preferable with a PR.
+So make an issue if you see options for improvements, but preferably in the form of a PR.
 
 ## Architecture
 
@@ -50,7 +50,7 @@ The basic flow of a playbook is as follows:
 8. If necessary notify sysadmin of remaining manual steps to perform.
 
 We try not to overwrite things in the current application if not related to SSO.
-We try not to initialize a database contents.
+We try not to initialize a database contents. Still, **always make a backup first!**
 
 **Please read the playbook you like to deploy and understand what it does before using it!!!**
 

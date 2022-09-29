@@ -7,8 +7,14 @@ Welcome to the Project Single Sign On wiki!
 Over the past months, Onestein has sponsored the development of a set of Ansible playbooks to configure Single Sign On (SSO) for several popular open source applications.
 
 These Ansible playbooks do not use roles or other advanced stuff.
+
+**Their intended use is to setup SSO in an internal network. Do not use these on systems connected to the internet (yet)**.
+
 They are as 'flat' as possible so that a sysadmin can easily read how they work and what they do.
-This way it should be relatively easy to adapt they playbooks for your own organization.
+This way it should be relatively easy to adapt the playbooks for your own organization.
+
+During this project a lot was learned. That also means that earlier playbooks could still need stuff that later playbooks already have.
+We are working currently working on this.
 
 If you like to add your work to this repo, please do so and send us a pull request.
 
@@ -26,6 +32,8 @@ Table of content (could be out of sync with wiki)
 - [Read this first](wiki/Read-this-first)
 - [Setup. Basically explaining Ansible vault](wiki/Setup)
 - Applications (trying to do this in alphabetical order)
+  - [Bitwarden](wiki/Bitwarden)
+  - [Jenkins](wiki/Jenkins)
   - [Xwiki](wiki/Xwiki)
 
 # Keep calm...
