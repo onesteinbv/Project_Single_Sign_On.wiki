@@ -1,8 +1,8 @@
-# Creating your initial setup
+# TL;DR: Get me started quickly / Creating your initial setup
 
 To get things set up, you need to look at the 'global_vars.yml' file and set the variables to match your environment.
 First install the install the Keycloak server if you haven't got one yet.
-Define your own 'realm' in keycloak and enter the name in the 'global_vars.yml´ file.
+Define your own 'realm' in keycloak (using the GUI) and enter the name in the 'global_vars.yml´ file.
 
 Edit the encrypted-vars.yml file and change the settings to make your environment.
 See below for the mandatory contents.
@@ -15,6 +15,23 @@ and put it in the 'files' subdirectory.
 
 **A lot of Keycloak installation assume you proxy the "/auth" url to the Keycloak back-end.
 We don't. So take this into account when reading online about Keycloak Url' starting with "/auth"
+
+A lot of applications expect SSL connections between SP (the application providing a service) and the Idp (server doing the identity checks).
+Some people are really good in working with OpenSSL in the command line. I'm not one of this people.
+But the 'mkcert' project is a brilliant tool for this.
+Please see the [mkcert](https://github.com/FiloSottile/mkcert/) project page on Github for more info.
+
+Basically what you do is:
+```
+ $ # Setup the mkcert program after downloading.
+ $ mkcert -install
+ $ # Have mkcert create a root CA for signing your keys.
+ $ mkcert -CAROOT
+ $ # Have mkcert create a 'wildcard' ssl certificate
+ $ mkcert "*.your-internal-network-name.lan"
+ $ # Now upload the results using the install-ssl-infra.yml playbook.
+```
+
 
 The rest of the page talks about Ansible vault and how to secure passwords.
 If you know this already, you can skip this page.
@@ -41,6 +58,7 @@ keycloak_server_url: https://kc.your-domain.tld
 realm: my_realm
 domain: my-domain.lan  
 timezone: Europe/Amsterdam
+root_ca_path: /usr/local/share/ca-certificates/mkcert_development_CA_62225839681785622328732999788222374785.crt
 
 # If you are using Bitwarden
 bw_organization_name: "Organizationname"

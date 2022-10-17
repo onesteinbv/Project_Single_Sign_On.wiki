@@ -30,7 +30,8 @@ All applications should have their own wiki page describing possible pitfalls.
 Table of content (could be out of sync with wiki)
 
 - [Read this first](wiki/Read-this-first)
-- [Setup. Basically explaining Ansible vault](wiki/Setup)
+- [TL;DR Quick setup. After that; explaining Ansible vault](wiki/Setup)
+- [Adding your own application to the list below](wiki/Howto-add-your-application)
 - Applications (trying to do this in alphabetical order)
   - [Bitwarden](wiki/Bitwarden)
   - [Gitlab](wiki/Gitlab)
