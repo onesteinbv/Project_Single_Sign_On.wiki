@@ -11,7 +11,8 @@ There are a few things to consider:
 - Since the changes surrounding the CentOS distribution, combined with the fact that FreeIPA focusses on CentOS, we migrated to Rocky Linux without any problem at all.
 - It is easy to add a FreeIPA server in Keycloak. Just select the correct domain, open the `User Federation` →  `Add Provider`  →  `LDAP`. 
   From the Vendor drop down list, select Red Hat Directory Server. *You will need to change the UUID LDAP attribute value to `ipaUniqueID`* . This attribute is only available with a non-anonymous bind, so arrange for some LDAP credentials to use for the connection.
-- The 'Red Hat Directory Server' has one error. Not all default synced attributes are correct. The firstname attribute of the user should be 'givenName'.
+- The default 'Red Hat Directory Server' sync setup has an error. Not all default synced attributes are correct. The firstname attribute of the user should be 'givenName'.
+  In KeyCloak: go to User Federation and select your LDAP provider. Locate at the top the "Mappers" tab. Edit the mapper for 'first name´. Change the value of the field 'LDAP Attribute' from 'cn' to 'givenName'. Sync the users again and notice that first name field is now correct.
 - You will run into some challenges that the 'ipaUniqueID' does not map to previously used user-ids when you migrate with application to an SSO setup. Especially NextCloud and Xwiki do things default in a different way.
   If you don´t migrate from a previous setup, but this is a first roll-out you should (probably) be fine. 
 

@@ -20,3 +20,8 @@ Also, the browser extension "saml-tracer" has proven to be extremely valuable at
 
 - [What is an Entity ID](https://spaces.at.internet2.edu/display/federation/saml-metadata-entityid)
 
+
+## Tips
+
+- The default 'Red Hat Directory Server' sync setup has an error. Not all default synced attributes are correct. The firstname attribute of the user should be 'givenName'.
+  In KeyCloak: go to User Federation and select your LDAP provider. Locate at the top the "Mappers" tab. Edit the mapper for 'first name´. Change the value of the field 'LDAP Attribute' from 'cn' to 'givenName'. Sync the users again and notice that first name field is now correct.
